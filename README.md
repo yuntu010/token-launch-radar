@@ -65,3 +65,7 @@ category, chain, score band, watchlist-only, and a pre-token / live-token
 switch. Click any row for its detail view: model breakdown and farm plan.
 State is kept in the URL hash, so `#p=<slug>` opens a protocol and
 `#category=<name>` filters the board.
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/yuntu010/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/yuntu010/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
